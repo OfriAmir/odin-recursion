@@ -1,2 +1,2 @@
 # web-template1
-A template for a website with HTML, CSS, JS, package.json, webpack.configuration.js, .gitignore and maybe more...
+Solve 2 problems leveraging recursion - Fibonacci and Merge Sort.
