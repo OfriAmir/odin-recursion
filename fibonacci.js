@@ -10,4 +10,12 @@ function fibonacci (n) {
     }
 }
 
+function fibonacciIterative (n){
+    let returnArr = [0,1]
+    for (let i = 2; i < n; i++){
+        returnArr.push(returnArr[i-1] + returnArr[i-2])
+    }
+    return returnArr
+}
+
 module.exports = fibonacci
